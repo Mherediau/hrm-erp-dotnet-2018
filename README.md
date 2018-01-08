@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A comprehensive enterprise HR management system built with ASP.NET MVC 5 for a manufacturing company managing 1,500+ employees across 5 locations. The system handles complete employee lifecycle management including recruitment, attendance, leave, payroll, and performance management.
+Enterprise HR management system built with ASP.NET MVC 5 for a manufacturing company managing 1,500+ employees across 5 locations. The system handles complete employee lifecycle management including recruitment, attendance, leave, payroll, and performance management.
 
 ## Business Context
 
